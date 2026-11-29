@@ -1,7 +1,9 @@
 # Only for local checks - the platform's build does not install these.
-# httpx isn't pinned here separately: requirements.txt already locks it (a transitive
-# dependency of openai), and that version works fine for FastAPI's TestClient too - pinning
-# a second, older httpx here previously conflicted with the one in requirements.txt.
+# httpx used to come transitively via openai's own httpx dependency; openai 3.x moved to httpx2,
+# so classic httpx (used directly by tests/test_smoke.py to build a fake upstream request, and by
+# FastAPI's TestClient) is now pinned here explicitly - within starlette's own declared range
+# (httpx<0.29.0,>=0.27.0 for its "full" extra).
 -r requirements.txt
+httpx==0.28.1
 pytest==9.1.1
 ruff==0.17.5
