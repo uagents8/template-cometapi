@@ -4,6 +4,6 @@
 # FastAPI's TestClient) is now pinned here explicitly - within starlette's own declared range
 # (httpx<0.29.0,>=0.27.0 for its "full" extra).
 -r requirements.txt
-httpx==0.28.1
+httpx==0.29.0
 pytest==9.1.1
 ruff==0.17.5
