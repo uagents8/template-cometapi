@@ -1,5 +1,5 @@
 pip==26.3
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn[standard]==0.55.0
 openai==3.60.0
 pydantic==2.14.4
