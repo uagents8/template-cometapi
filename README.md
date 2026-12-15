@@ -2,11 +2,10 @@
 
 [![Deploy to uagents8](https://img.shields.io/badge/Deploy%20to-uagents8-6366f1?style=for-the-badge)](https://app.uagents8.com)
 
-A small CometAPI agent behind FastAPI, ready to deploy on uAgents8 and to point at your own models. CometAPI is an OpenAI-compatible gateway to 500+ models (OpenAI, Anthropic, Google, DeepSeek and more) behind one key and one base URL. One of uAgents8's provider templates, alongside its framework templates (LangGraph, with CrewAI and the OpenAI Agents SDK planned).
+A small CometAPI agent behind FastAPI, ready to deploy on uAgents8 and to point at your own models. CometAPI is an OpenAI-compatible gateway to 500+ models (OpenAI, Anthropic, Google, DeepSeek and more) behind one key and one base URL. One of uAgents8's provider templates, alongside its framework templates (LangGraph, CrewAI and the OpenAI Agents SDK).
 
-> **Today, the badge opens the dashboard**, where **+ Deploy Agent -> Source -> GitHub**,
-> pointed at this repository, deploys it in the steps below - a dedicated "Templates" option in
-> the wizard is coming soon. **Use this as a GitHub template.** Click **Use this template**
+> **Today, the badge opens the dashboard**, where **+ Deploy Agent -> Source -> Start with a
+> template -> CometAPI starter** deploys it in the steps below. **Use this as a GitHub template.** Click **Use this template**
 > above to create your own copy in *your* GitHub account - never a write back to this
 > repository. Download the code instead if you'd rather redeploy through Code Archive.
 
@@ -70,8 +69,9 @@ Checks: `pip install -r requirements-dev.txt && ruff check . && pytest`.
 
 1. Press **+ Deploy Agent**.
 2. **Details**: give it a name.
-3. **Source**: either **GitHub** (this repository, branch `main`) or **Code Archive**: from this
-   folder run `zip template-cometapi.zip main.py requirements.txt` and upload the file.
+3. **Source**: under **Start with a template**, pick **CometAPI starter** (fastest), or **GitHub**
+   (this repository, branch `main`), or **Code Archive**: from this folder run
+   `zip template-cometapi.zip main.py requirements.txt` and upload the file.
 4. **Configure**: paste your `COMETAPI_KEY` if you have one (Sensitive on); resource size **T** (256 MB) is plenty.
 5. **Confirm**, then **Deploy agent**.
 
