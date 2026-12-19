@@ -83,4 +83,4 @@ CometAPI is a drop-in for the OpenAI SDK: `respond()` in `main.py` creates an `A
 
 ## About this repository
 
-Maintained by the uAgents8 team. CI lints, runs the smoke tests and calls the running server on every push and once a week (`.github/workflows/ci.yml`); a separate weekly job (`.github/workflows/deploy-check.yml`) deploys this exact template to the platform's own e2e sandbox, calls `POST /chat` with an arithmetic message (so it passes with no CometAPI key or cost), and deletes it.
+Maintained by the uAgents8 team. CI lints, runs the smoke tests and calls the running server on every push and once a week (`.github/workflows/ci.yml`); a separate weekly job (`.github/workflows/deploy-check.yml`) deploys this exact template to the platform with a test account, calls `POST /chat` with an arithmetic message (so it passes with no CometAPI key or cost), and deletes it.
